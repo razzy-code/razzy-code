@@ -8,7 +8,7 @@
 
 ### stack
 
-<img src="stack.svg" alt="C, C++, PHP, JavaScript, Node.js, React, Java, Android, MariaDB, Python, HTML ve CSS, Win32 API, CMake, NSM UI" width="100%">
+<img src="stack.svg" alt="C, C++, Java, Python, PHP, JavaScript, TypeScript, HTML, CSS, Node.js, Next.js, MySQL, Android, Electron, Unreal Engine, Unity, Ren'Py, Git, Reverse Engineering" width="100%">
 
 ### Ürünler
 
