@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 508" width="1000" height="508" role="img" aria-label="NSM Yazılım sürüm geçmişi">
+<rect x="0.5" y="0.5" width="999" height="507" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M0.5 12.5a12 12 0 0 1 12-12h975a12 12 0 0 1 12 12v26h-999z" fill="#161b22"/>
+<circle cx="24" cy="20" r="6" fill="#e5383b"/><circle cx="44" cy="20" r="6" fill="#8b2a33"/><circle cx="64" cy="20" r="6" fill="#4a1d24"/>
+<text x="500.0" y="25" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">nsm@yazilim: ~</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16">
+<text x="24" y="64"><tspan fill="#e5383b">$</tspan><tspan fill="#e6edf3" dx="10">whoami</tspan></text>
+<text x="24" y="92" fill="#c9d1d9">NSM Yazılım: web, Android ve Windows için kendi ürünlerimiz.</text>
+<text x="24" y="148"><tspan fill="#e5383b">$</tspan><tspan fill="#e6edf3" dx="10">cat surumler.log</tspan></text>
+<text x="24" y="176"><tspan fill="#6e7681">[2026-12-19]</tspan><tspan x="170" fill="#ff7b72">MuteKey</tspan><tspan x="320" fill="#c9d1d9">Tanıtım sayfası ve belgeler yayında.</tspan></text>
+<text x="24" y="204"><tspan fill="#6e7681">[2026-12-09]</tspan><tspan x="170" fill="#ff7b72">OpenDPI</tspan><tspan x="320" fill="#c9d1d9">0.6.2: güncellemeler beş dakikada bir denetlenir.</tspan></text>
+<text x="24" y="232"><tspan fill="#6e7681">[2026-12-09]</tspan><tspan x="170" fill="#ff7b72">MuteKey</tspan><tspan x="320" fill="#c9d1d9">1.1.3: güncellemeler beş dakikada bir denetlenir.</tspan></text>
+<text x="24" y="260"><tspan fill="#6e7681">[2026-12-08]</tspan><tspan x="170" fill="#ff7b72">MuteKey</tspan><tspan x="320" fill="#c9d1d9">1.1.0: mikrofonu kullanan programlar, profiller ve kurallar.</tspan></text>
+<text x="24" y="288"><tspan fill="#6e7681">[2026-12-08]</tspan><tspan x="170" fill="#ff7b72">OpenDPI</tspan><tspan x="320" fill="#c9d1d9">0.6.0: temalar.</tspan></text>
+<text x="24" y="316"><tspan fill="#6e7681">[2026-12-06]</tspan><tspan x="170" fill="#ff7b72">MuteKey</tspan><tspan x="320" fill="#c9d1d9">1.0.0: ilk sürüm.</tspan></text>
+<text x="24" y="344"><tspan fill="#6e7681">[2026-12-05]</tspan><tspan x="170" fill="#ff7b72">SporTotoBul</tspan><tspan x="320" fill="#c9d1d9">Android 2.4.0: yeni tasarım.</tspan></text>
+<text x="24" y="372"><tspan fill="#6e7681">[2026-11-06]</tspan><tspan x="170" fill="#ff7b72">OpenDPI</tspan><tspan x="320" fill="#c9d1d9">0.3.0: tek tıkla aç ve kapat.</tspan></text>
+<text x="24" y="400"><tspan fill="#6e7681">[2026-10-31]</tspan><tspan x="170" fill="#ff7b72">OpenDPI</tspan><tspan x="320" fill="#c9d1d9">0.1.0: ilk sürüm.</tspan></text>
+<text x="24" y="428"><tspan fill="#6e7681">[2026-10-17]</tspan><tspan x="170" fill="#ff7b72">SporTotoBul</tspan><tspan x="320" fill="#c9d1d9">Android 2.3.0.</tspan></text>
+<text x="24" y="456" fill="#e5383b">$</text><rect x="44" y="442" width="9" height="18" fill="#e6edf3" fill-opacity="0.8"/>
+</g></svg>
