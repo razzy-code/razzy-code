@@ -8,7 +8,7 @@
 
 ### stack
 
-<img src="stack.svg" alt="C, C++, Java, Python, PHP, JavaScript, TypeScript, HTML, CSS, Node.js, Next.js, MySQL, Android, Electron, Unreal Engine, Unity, Ren'Py, Git, Reverse Engineering" width="100%">
+<img src="stack.svg" alt="C, C++, C#, Assembly, Java, Kotlin, Python, PHP, JavaScript, TypeScript, Visual Basic .NET, HTML, CSS, SQL, Node.js, Next.js, MySQL, Android, Electron, Unreal Engine, Unity, Godot, Ren'Py, Git, Reverse Engineering" width="100%">
 
 ### Ürünler
 
